@@ -1,2 +1,3 @@
-# Vishwa06
-Enhancing road safety with AI-driven traffic accident analysis and prediction
+# Image Processing Service
+
+This is my implementation of the Image Processing Service project from [roadmap.sh](https://roadmap.sh/projects/image-processing-service).
